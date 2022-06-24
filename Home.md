@@ -3,4 +3,8 @@
 ## 6/23
 * Yesterday: Conceptualized the database and messed around with selenium.
 * Today: Start creating models
-* Challenges: Wondering how I'm going to store the type for reimbursements
+* Challenges: Wondering how I'm going to store the type for reimbursements.
+## 6/24
+* Yesterday: Setup my database and placeholder classes.
+* Today: Start creating functions.
+* Challenges: Figuring out the balance between testing and making more functions.
