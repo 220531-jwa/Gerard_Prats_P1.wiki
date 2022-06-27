@@ -8,3 +8,7 @@
 * Yesterday: Setup my database and placeholder classes.
 * Today: Start creating functions.
 * Challenges: Figuring out the balance between testing and making more functions.
+## 6/27
+* Yesterday: Started creating functions.
+* Today: Continue creating functions, and start endpoints.
+*Challenges: Time.
