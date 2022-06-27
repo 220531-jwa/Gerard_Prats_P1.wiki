@@ -11,4 +11,4 @@
 ## 6/27
 * Yesterday: Started creating functions.
 * Today: Continue creating functions, and start endpoints.
-*Challenges: Time.
+* Challenges: Time.
