@@ -12,3 +12,7 @@
 * Yesterday: Started creating functions.
 * Today: Continue creating functions, and start endpoints.
 * Challenges: Making time.
+## 6/28
+* Yesterday: Created most of the functions.
+* Today: Finish making functions and endpoints.
+* Challenges: Refactored my code.
