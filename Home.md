@@ -16,3 +16,7 @@
 * Yesterday: Created most of the functions.
 * Today: Finish making functions and endpoints.
 * Challenges: Refactored my code.
+## 6/29
+* Yesterday: Finished the functions and tested code.
+* Today: Start making the webpage.
+* Challenges: Figuring our how to store grading formats
