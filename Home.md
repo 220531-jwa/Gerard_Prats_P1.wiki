@@ -20,3 +20,7 @@
 * Yesterday: Finished the functions and tested code.
 * Today: Start making the webpage.
 * Challenges: Figuring our how to store grading formats
+## 6/30
+# Yesterday: Started on frontend
+# Today: Continue working on front end
+# Challenges: Staying focused
