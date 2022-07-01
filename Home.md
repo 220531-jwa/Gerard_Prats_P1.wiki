@@ -24,3 +24,7 @@
 *  Yesterday: Started on frontend
 *  Today: Continue working on front end
 *  Challenges: Staying focused
+## 7/1
+* Yesterday: Started the front end
+* Today: Continue working on front end
+* Challenges: Remembering how to use everything
